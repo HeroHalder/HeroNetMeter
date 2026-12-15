@@ -15,10 +15,20 @@ A lightweight Windows taskbar internet speed meter featuring a real-time analog 
 - Adaptive Topmost Behavior
 - Lightweight Windows Desktop Utility
 
+## Screenshot
+
+![Hero Net Meter](assets/hero-net-meter.png)
+
 ## System Requirements
 
 - Windows 10 / Windows 11
 - 64-bit Windows
+
+## Download
+
+Download the latest version of Hero Net Meter:
+
+[![Download Latest Release](https://img.shields.io/badge/Download-Latest%20Release-brightgreen?style=for-the-badge)](https://github.com/HeroHalder/HeroNetMeter/releases/latest)
 
 ## Installation
 
