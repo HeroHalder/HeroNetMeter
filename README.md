@@ -1,3 +1,7 @@
+[![Download](https://img.shields.io/github/v/release/HeroHalder/HeroNetMeter?style=for-the-badge&color=brightgreen)](https://github.com/HeroHalder/HeroNetMeter/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/HeroHalder/HeroNetMeter/total?style=for-the-badge)](https://github.com/HeroHalder/HeroNetMeter/releases)
+[![Platform](https://img.shields.io/badge/Platform-Windows-blue?style=for-the-badge)](https://github.com/HeroHalder/HeroNetMeter)
+
 # Hero Net Meter
 
 A lightweight Windows taskbar internet speed meter featuring a real-time analog speed gauge, download/upload monitoring, and adaptive topmost behavior.
